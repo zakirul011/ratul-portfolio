@@ -1,0 +1,1006 @@
+/* XL Device :1200px. */
+@media (min-width: 1300px) and (max-width: 1600px) {
+    .hero-title h2 {
+        font-size: 129.565px;
+        letter-spacing: normal;
+    }
+    .hero-slider {
+        width: 44%;
+    }
+    .hero-text {
+        max-width: 750px;
+    }
+    .hero-area {
+        padding-top: 80px;
+        padding-bottom: 160px;
+    }
+    .slick-slide {
+        margin-left: 40px;
+    }
+    .hero-content {
+        margin-top: 90px;
+    }
+    .title_line_1 img {
+        bottom: -85px;
+        width: 82.1px !important;
+        left: -23.9px;
+    }
+    .title_line_2 {
+        margin-left: 187px;
+        top: 5px;
+        z-index: 2;
+    }
+    .container {
+        max-width: 1140px;
+    }
+    .title_line_2 img {
+        width: 55px;
+        margin-left: 12px;
+    }
+    .frame-wrap {
+        width: 580px;
+    }
+    .frame-wrap.frame-2 {
+        width: 610px;
+        left: -60px;
+    }
+    .ware-frame-area .container {
+        max-width: 1300px;
+    }
+    .frame-2 .wareframe-info {
+        margin-top: 22px;
+    }
+    .frame-text h4 {
+        font-size: 32px;
+        line-height: 117%;
+    }
+    .ex-content p {
+        font-size: 19px;
+    }
+    .accordion-body {
+        padding: 20px 20px;
+        padding-bottom: 5px;
+    }
+    .accordion-item:first-child {
+        margin-top: 0;
+    }
+    .accordion-body p {
+        font-size: 16px;
+        line-height: 135%;
+    }
+    .from-item input {
+        height: 60px;
+    }
+    .from-item label {
+        font-size: 16px;
+    }
+    .from-item textarea {
+        height: 165px;
+    }
+    img.ware-shp {
+        left: 115px;
+    }
+    .line_1 {
+        left: 11.3%;
+    }
+    .line_4 {
+        right: 11.3%;
+    }
+
+}
+
+
+
+
+/* XL Device :1200px. */
+@media (min-width: 1200px) and (max-width: 1449px) {
+    .hero-title h2 {
+        font-size: 120.565px;
+        letter-spacing: normal;
+    }
+    .hero-slider {
+        width: 47%;
+    }
+    .hero-text {
+        max-width: 750px;
+    }
+    .hero-area {
+        padding-top: 80px;
+        padding-bottom: 160px;
+    }
+    .slick-slide {
+        margin-left: 40px;
+    }
+    .hero-content {
+        margin-top: 90px;
+    }
+    .title_line_1 img {
+        bottom: -75px;
+        width: 76.1px !important;
+        left: -21.9px;
+    }
+    .title_line_2 {
+        margin-left: 175px;
+        top: 5px;
+        z-index: 2;
+    }
+    .container {
+        max-width: 1140px;
+    }
+    .title_line_2 img {
+        width: 55px;
+        margin-left: 12px;
+    }
+    .frame-wrap {
+        width: 580px;
+    }
+    .frame-wrap.frame-2 {
+        width: 620px;
+        left: -30px;
+    }
+    .ware-frame-area .container {
+        max-width: 1300px;
+    }
+    .frame-2 .wareframe-info {
+        margin-top: 22px;
+    }
+    .frame-text h4 {
+        font-size: 32px;
+        line-height: 117%;
+    }
+    .ex-content p {
+        font-size: 19px;
+    }
+    .accordion-body {
+        padding: 20px 20px;
+        padding-bottom: 5px;
+    }
+    .accordion-item:first-child {
+        margin-top: 0;
+    }
+    .accordion-body p {
+        font-size: 16px;
+        line-height: 135%;
+    }
+    .from-item input {
+        height: 60px;
+    }
+    .from-item label {
+        font-size: 16px;
+    }
+    .from-item textarea {
+        height: 165px;
+    }
+    img.ware-shp {
+        left: 50px;
+    }
+    .line_1 {
+        left: 11.3%;
+    }
+    .line_4 {
+        right: 11.3%;
+    } 
+    .frame-wrap.frame-1 {
+        right: -25px;
+    }
+    .ware-frame-area .container {
+        max-width: 1170px;
+    }
+    .blog-text {
+        padding-right: 20px;
+        margin-top: 10px;
+    }
+    .blog-text h4 {
+        font-size: 18px;
+        line-height: 25px;
+    }
+    .product-card {
+        padding: 20px 15px;
+    }
+
+
+}
+
+
+
+
+@media (min-width: 1200px) and (max-width: 1300px) {
+
+
+
+}
+
+
+
+
+
+
+
+/* LG Device :992px. */
+@media (min-width: 992px) and (max-width: 1199px) {
+    .mainemnu ul li {
+        display: inline-block;
+        margin-right: 30px;
+    }
+    .resume-btn a {
+        font-size: 16px;
+        line-height: 20px;
+    }
+    .header-btn {
+        margin-left: 35px;
+    }
+    .hero-title h2 {
+        font-size: 95px;
+        letter-spacing: 1px;
+    }
+    .title_line_2 {
+        margin-left: 140px;
+        top: 0px;
+        z-index: 2;
+    }
+    .title_line_2 img {
+        width: 50px;
+    }
+    .hero-text {
+        max-width: 555px;
+    }
+    .hero-item h2 {
+        font-size: 24px;
+        line-height: 32px;
+        margin-bottom: 10px;
+    }
+    .hero-item p {
+        letter-spacing: .2px;
+        font-size: 15px;
+    }
+    .hero-slider {
+        width: 50%;
+        bottom: 0;
+    }
+    .slick-slide {
+        margin-left: 25px;
+    }
+    .product-card {
+        padding: 15px;
+    }
+    .title_line_1 img {
+        position: absolute;
+        bottom: -63px;
+        width: 60.4px !important;
+        left: -17.5px;
+    }
+    .hero-area {
+        position: relative;
+        padding-top: 60px;
+        padding-bottom: 190px;
+        overflow: hidden;
+    }
+    .slick-dots {
+        padding-left: 25px;
+    }
+    .step-lists ul li {
+        font-size: 18px;
+        line-height: 25px;
+    }
+    .step-lists {
+        padding-left: 60px;
+    }
+    .project-slider .slick-slide {
+        margin: 0 10px;
+    }
+    .product-text {
+        margin-top: -25px;
+        padding-right: 0;
+    }
+    .project-area {
+        padding-left: 15px;
+        padding-right: 15px;
+    }
+    .ex-content p {
+        font-size: 16px;
+        line-height: 138%;
+    }
+    .blog-text h4 {
+        font-size: 16px;
+        line-height: 20px;
+        letter-spacing: 0px;
+    }
+  
+    .blog-text {
+        padding-right: 15px;
+        margin-top: 10px;
+    }
+    .accordion-body p {
+        font-size: 15px;
+        line-height: 135%;
+    }
+    .footer-menu ul li {
+        margin-right: 30px;
+    }
+    .faq-question {
+        padding-top: 15px;
+    }
+    .faq-area {
+        padding: 60px 0;
+    }
+    img.ware-shp {
+        display: none;
+    }
+    .ware-frame-area {
+        padding: 60px 0;
+    }
+    .frame-wrap.frame-1 {
+        right: -15px;
+    }
+    .frame-wrap.frame-2 {
+        left: -15px;
+    }
+    .frame-text {
+        padding: 25px;
+        padding-bottom: 25px;
+    }
+    .frame-text h4 {
+        font-size: 28px;
+    }
+    .wareframe-info ul li {
+        font-size: 14px;
+        line-height: 19px;
+        padding-left: 12px;
+    }
+    .frame-interface {
+        padding: 20px 25px;
+        padding-right: 20px;
+    }
+    .frame-text h4 br {
+        display: none;
+    }
+    .frame-text {
+        width: 90%;
+    }
+    .frame-1 .frame-text {
+        width: 90%;
+    }
+    .from-item input {
+        height: 60px;
+    }
+    .from-item textarea {
+        height: 165px;
+    }
+    .frame-2 .wareframe-info {
+        margin-top: 16px;
+    }
+
+}
+ 
+
+
+
+
+
+
+
+/* LG Device :992px. */
+@media (min-width: 768px) and (max-width: 991px) {
+    .hero-title h2 {
+        font-size: 70px;
+    }
+    .title_line_2 img {
+        width: 35px;
+    }
+    .title_line_1 img {
+        display: none;
+    }
+    .title_line_2 {
+        margin-left: 60px;
+        top: -10px;
+        z-index: 2;
+    }
+    .hero-slider {
+        width: 62%;
+        right: -12%;
+    }
+    .slick-slide {
+        margin-left: 20px;
+    }
+    .product-card {
+        padding: 15px;
+        padding-right: 0;
+    }
+    .product-text p {
+        font-size: 14px;
+    }
+    .hero-area {
+        padding-top: 70px;
+        padding-bottom: 100px;
+        margin-bottom: 25px;
+    }
+    .mainemnu ul li a {
+        font-size: 16px;
+        line-height: 20px;
+    }
+    .resume-btn a {
+        font-size: 15px;
+        line-height: 20px;
+    }
+    .header-btn a {
+        font-size: 15px;
+        line-height: 20px;
+        padding: 9px 22px;
+    }
+    .header-btn {
+        margin-left: 20px;
+    }
+    .mainemnu ul li {
+        margin-right: 15px;
+    }
+    .hero-item h2 {
+        font-size: 24px;
+        line-height: 32px;
+    }
+    .hero-item p {
+        font-size: 15px;
+    }
+    .hero-content {
+        margin-top: 40px;
+    }
+    .hero-text {
+        max-width: 400px;
+    }
+    .hero-item {
+        margin-top: 25px;
+    }
+    .step-lists ul li {
+        font-size: 16px;
+        line-height: 22px;
+        padding-left: 16px;
+    }
+    .step-lists li:after {
+        width: 7px;
+        height: 7px;
+    }
+    .step-lists {
+        margin-top: 35px;
+        padding-left: 50px;
+    }
+    .step-title span {
+        width: 65px;
+        height: 65px;
+    }
+    .step-title span img {
+        width: 30px;
+    }
+    span.step-line-Y {
+        left: 33px;
+    }
+    .step-wrap-single.step_two {
+        margin-top: -35px;
+    }
+    .step-wrap-single.step_two .step-box {
+        width: 62%;
+    }
+    .step_three span.step-line-X {
+        top: -35px;
+        width: 75%;
+    }
+    span.step-line-X {
+        position: absolute;
+        left: 37px;
+        width: 75%;
+        margin-left: -2px;
+        transition: .3s;
+    }
+    .step_three .step-line-Y {
+        top: -35px;
+        background: #B173FF;
+        left: 34px;
+        height: 99%;
+    }
+    .step-title h2 {
+        font-size: 25px;
+        line-height: 35px;
+    }
+    .hero-item.hero-item-2 {
+        margin-left: 60px;
+    }
+    img.ware-shp {
+        display: none;
+    }
+    .step-title {
+        margin-bottom: 0;
+    }
+    .blog-card {
+        margin-bottom: 35px;
+    }
+    .faq-wrapper {
+        margin-top: 50px;
+    }
+    .footer-menu ul li {
+        margin-right: 25px;
+    }
+    .experience-warp-right {
+        margin-top: 50px;
+    }
+
+
+
+
+
+
+    .wareframe-wrapper {
+        display: block;
+    }
+    .frame-wrap {
+        margin-bottom: 30px;
+    }
+    .frame-interface {
+        padding: 20px 40px;
+        width: 100%;
+        display: flex;
+        flex-wrap: wrap;
+    }
+    .wareframe-info {
+        width: 100%;
+    }
+    .frame-1 .frame-text {
+        width: 100%;
+    }
+    .frame-layout {
+        padding-right: 0;
+        width: 100%;
+        margin-bottom: 20px;
+    }
+    .frame-wrap.frame-1 {
+        right: unset;
+        width: 100%;
+    }
+    .frame-wrap.frame-2 {
+        width: 100%;
+        left: unset;
+    }
+    .frame-text {
+        padding: 40px;
+        width: 100%;
+        padding-bottom: 30px;
+    }
+    .frame-2 .frame-text {
+        padding-top: 30px;
+    }
+    .frame-interface {
+        border-radius: 0 0px 10px 10px;
+    }
+    .frame-2 .wareframe-info {
+        margin-top: 0;
+    }
+}
+ 
+
+
+
+
+
+
+/* SM Small Device :320px. */
+@media only screen and (max-width: 767px) {
+   
+    .wareframe-wrapper {
+        display: block;
+    }
+    .frame-wrap {
+        margin-bottom: 30px;
+    }
+    .frame-interface {
+        padding: 20px 40px;
+        width: 100%;
+        display: flex;
+        flex-wrap: wrap;
+    }
+    .wareframe-info {
+        width: 100%;
+    }
+    .frame-1 .frame-text {
+        width: 100%;
+    }
+    .frame-layout {
+        padding-right: 0;
+        width: 100%;
+        margin-bottom: 20px;
+    }
+    .frame-wrap.frame-1 {
+        right: unset;
+        width: 100%;
+    }
+    .frame-wrap.frame-2 {
+        width: 100%;
+        left: unset;
+    }
+    .frame-text {
+        padding: 40px;
+        width: 100%;
+        padding-bottom: 30px;
+    }
+    .frame-2 .frame-text {
+        padding-top: 30px;
+    }
+    .frame-interface {
+        border-radius: 0 0px 10px 10px;
+    }
+    .frame-2 .wareframe-info {
+        margin-top: 0;
+    }
+    .mainemnu {
+        display: none;
+    }
+    .resume-btn {
+        display: none;
+    }
+    .header-btn a img{
+        display: inline-block;
+    }
+    .header-btn span{
+        display: none;
+    }
+    .header-btn a {
+        padding: 6px 8px;
+    }
+    .menu_bars{
+        display: inline-block;
+        cursor: pointer;
+    }
+    .header-btn {
+        margin-left: 15px;
+    }
+    .menu_bars img {
+        width: 28px;
+    }
+    header.header-area {
+        padding: 20px 0;
+    }
+    .title_line_1 img {
+        display: none;
+    }
+    .hero-title h2 {
+        font-size: 60px;
+        letter-spacing: 1px;
+    }
+    .title_line_2 {
+        margin-left: 105px;
+        top: 0;
+    }
+    .hero-slider {
+        width: 100%;
+        position: relative;
+        right: 0;
+        bottom: 0;
+        margin-bottom: 25px;
+    }
+    .hero-slider  .slick-slide {
+        margin-left: 0px;
+    }
+   .slick-current .product-card{
+        margin-top: 0px;
+    }
+    .hero-slider .slide_item {
+        padding-top: 40px;
+    }
+    .hero-area {
+        padding-top: 50px;
+        padding-bottom: 70px;
+        overflow: hidden;
+    }
+    .hero-content {
+        margin-top: 20px;
+    }
+    .title_line_2 img {
+        width: 32px;
+        margin-left: 10px;
+    }
+    .hero-item h2 {
+        font-size: 18px;
+        line-height: 28px;
+    }
+    .hero-item {
+        margin-top: 20px;
+    }
+    .hero-item.hero-item-2 {
+        padding-left: 50px;
+    }
+    .hero-slider .slick-list {
+        padding-left: 0px!important;
+    }
+    .hero-slider .slick-slide {
+        margin-left: 25px;
+    }
+    .hero-slider .slick-dots {
+        padding-left: 25px;
+        line-height: 0;
+        top: 30px;
+    }
+    .blog-card {
+        margin-bottom: 25px;
+    }
+    .faq-area {
+        padding: 80px 0;
+        padding-top: 0;
+    }
+    .area-title h2 {
+        font-size: 20px;
+        line-height: 2px;
+    }
+    .faq-wrapper {
+        padding-top: 50px;
+    }
+    .area-title {
+        margin-bottom: 40px;
+    }
+    .footer-right {
+        flex-direction: row-reverse;
+    }
+    .footer-menu {
+        display: none;
+    }
+    .social-link li a {
+        width: 24px;
+        height: 24px;
+        line-height: 25px;
+        font-size: 14px;
+    }
+    .social-link ul li {
+        margin-left: 8px;
+    }
+    .footer_res_right a img {
+        width: 32px !important;
+    }
+    .footer_res_right{
+        display: inline-block;
+    }
+    .footer_res_right a {
+        display: inline-block;
+        margin-left: 8px;
+    }
+    .accordion-body p {
+        font-size: 14px;
+    }
+    .from-item input {
+        height: 52px;
+    }
+    .blog-area .area-title a {
+        display: none;
+    }
+    .exp-thumb {
+        width: 60px;
+    }
+    .exp-text h4 {
+        font-size: 16px;
+    }
+    .exp-text p {
+        font-size: 14px;
+    }
+    .exp-text span {
+        font-size: 13px;
+    }
+    .exp-text {
+        width: calc(100% - 60px);
+        padding-left: 15px;
+        padding-right: 0px;
+    }
+    .experience-warp-right {
+        margin-top: 50px;
+    }
+    .ex-content p {
+        font-size: 16px;
+    }
+    .ex-content p br {
+        display: none;
+    }
+    .area-title h2 img {
+        width: 20px;
+    }
+    .custom-btn {
+        padding: 10px 20px;
+        font-size: 14px;
+    }
+    .slick-dots li button {
+        width: 8px;
+        height: 8px;
+        margin-right: 6px;
+    }
+    .step-title h2 {
+        font-size: 20px;
+        line-height: 30px;
+    }
+    .project-area .project-area-title {
+        display: block;
+    }
+    .step-title span {
+        width: 54px;
+        height: 54px;
+    }
+    .step-title span img {
+        width: 28px;
+    }
+   
+    .project-area .step-title {
+        margin-bottom: 30px;
+    }
+    .ware-frame-area {
+        padding: 40px 0;
+        padding-top: 65px;
+    }
+    .project-area {
+        padding: 70px 0;
+    }
+    img.ware-shp {
+        left: 0;
+        bottom: -184px;
+        height: 225px;
+    }
+    .step-box {
+        width: 100%;
+    }
+    .step-box {
+        width: 100% !important;
+        padding-bottom: 0;
+    }
+     span.step-line-X {
+        display: none;
+    }
+    span.step-line-Y {
+        left: 3px;
+        width: 4px;
+        top: 1px;
+        border-radius: 10px;
+        height: 100% !important;
+    }
+    .step-lists ul li {
+        font-size: 14px;
+        line-height: 18px;
+        margin-bottom: 10px;
+        padding-left: 15px;
+    }
+    .step-lists li:after {
+        width: 7px;
+        height: 7px;
+    }
+    .step-lists {
+        margin-top: 15px;
+        padding-left: 15px;
+        margin-bottom: 50px;
+    }
+    .step-wrap-single.step_two .step-box {
+        padding-bottom: 0px;
+    }
+    .step-lists {
+        display: inline-block;
+        width: 100%;
+    }
+    .step-wrap-single.step_two .step-lists {
+        margin-bottom: 20px;
+    }
+    .step-wrap-single.step_four:after {
+        display: none;
+    }
+    .step_one .step-line-Y {
+        background: linear-gradient(to bottom, #95EDDB 0%, #FB7DE8 100%);
+    }
+    .step_two span.step-line-Y {
+        background: linear-gradient( to bottom, #FB7DE8 0%, #B173FF 100%);
+    }
+    .step_three .step-line-Y {
+        background: linear-gradient(to bottom, #B173FF 0%, #95EDDB 100%);
+    }
+    .step_four.step-line-Y {
+        left: 3px;
+        width: 4px;
+        top: 91px;
+        border-radius: 10px;
+        height: 100% !important;
+    }
+    .step_four .step-box {
+        padding-bottom: 60px;
+    }
+    .step_three .step-lists {
+        margin-bottom: 20px;
+    }
+    .step_four span.step-line-Y {
+        top: 42px;
+        border-radius: 10px;
+        height: 180px !important;
+    }
+    .menu_x{
+        display: block;
+    }
+    .mainemnu {
+        display: flex;
+        align-items: center;
+        width: 100%;
+        max-width: 600px;
+        left: -100%;
+        position: fixed;
+        top: 0;
+        background: #181818;
+        height: 100%;
+        z-index: 9;
+        padding: 25px;
+        visibility: hidden;
+        transition: .3s ease-in-out;
+        opacity: 0;
+        padding-left: 35px;
+    }
+    .menu_x i {
+        font-size: 30px;
+        font-weight: 300;
+    }
+    .mainemnu ul li {
+        display: block;
+        margin: 0;
+        margin: 25px 0;
+    }
+    .mainemnu ul li a {
+        font-size: 24px;
+    }
+    .mainemnu.active {
+        left: 0;
+        visibility: visible;
+        opacity: 1;
+    }
+    .header-btn a:hover {
+        background: var(--color-teal);
+    }
+    .mainemnu:after {
+        position: absolute;
+        left: 35px;
+        background: #ffffff38;
+        height: 100%;
+        width: 1px;
+        content: '';
+        z-index: -1;
+        opacity: .1;
+        top: 0;
+    }
+    .frame-text h4 {
+        font-size: 20px;
+    }
+    .frame-text p {
+        font-size: 14px;
+    }
+    .line_1 {
+        left: 13px;
+    }
+    .line_4 {
+        right: 13px;
+    }
+    .line_3 {
+        right: 34%;
+    }
+    .line_2 {
+        left: 34%;
+    }
+    .show-more-btn {
+        margin-top: 20px;
+    }
+    .normal-slider .slick-dots {
+        top: 51px;
+    }
+    .blog-area {
+        padding-top: 0;
+    }
+
+}
+
+
+
+
+
+
+
+
+
+
+/* SM Small Device :550px. */
+@media only screen and (min-width: 576px) and (max-width: 767px) {
+
+  
+    
+    
+ 
+}
